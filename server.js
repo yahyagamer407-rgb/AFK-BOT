@@ -145,4 +145,4 @@ function cleanupBot(username) {
   bots.delete(username);
 }
 
-client.login('MTU3OTE4MjYxMDY2NjQ4Nzk3MQ.GFnZnS.w1Svxy-VDKqbqB2eUNt4RGGADPXeCBojugsz7c');
+client.login('MTU3OTE4MjYxMDY2NjQ4Nzk3MQ.Gzegsu.7QB21ZSseCVZ1Ltzwa_yPUzP-fwY37bEnZc-YY');
