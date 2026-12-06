@@ -1,0 +1,12 @@
+{
+  "name": "mc-discord-afk-bot",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "mineflayer": "^4.23.0"
+  }
+}
